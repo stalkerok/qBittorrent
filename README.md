@@ -5,7 +5,7 @@ System Requirements: Windows 10 (1809)+ / Windows 11 / Windows Server 2019+
 If necessary, you can run as many copies of the application as you like at the same time. To do this, simply extract the archive into different folders.
 
 <details>
-<summary></summary>
+<summary>Screenshots</summary>
 
 <img width="1920" height="1040" alt="2026-12-06_140252" src="https://github.com/user-attachments/assets/94075b4f-92ca-4cee-bc96-47724db934ec" />
 
